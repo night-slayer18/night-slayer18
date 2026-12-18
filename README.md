@@ -36,7 +36,7 @@
 
 ## ⚡ Stats
 
-I joined GitHub **5** years ago and since then I have pushed **2524** commits (Longest Streak: **387** days, Current Streak: **387** days), opened **4** issues, submitted **34** PRs, received **66** stars across **27** personal projects and contributed to **9** public repositories.
+I joined GitHub **5** years ago and since then I have pushed **2527** commits (Longest Streak: **388** days, Current Streak: **388** days), opened **4** issues, submitted **34** PRs, received **66** stars across **27** personal projects and contributed to **8** public repositories.
 
 ---
 
